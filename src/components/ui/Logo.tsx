@@ -18,7 +18,7 @@ export default function Logo({ variant = 'dark', size = 'md' }: LogoProps) {
     <Link href="/" className="flex items-center gap-3 group flex-shrink-0">
        <img
   src="https://res.cloudinary.com/dsgougicp/image/upload/q_auto/f_auto/v1778577016/WhatsApp_Image_2026-05-12_at_13.00.45_vnlqcl.jpg"
-  alt="Jyoti Garment"
+  alt="JYOTI GARMENTS"
   style={{ height: px * 1.8, width: 'auto' }}
 />
 
@@ -28,7 +28,7 @@ export default function Logo({ variant = 'dark', size = 'md' }: LogoProps) {
           className="font-display font-bold tracking-wide transition-colors"
           style={{ color: textColor, fontSize }}
         >
-          JYOTI GARMENT
+          JYOTI GARMENTS
         </span>
         <div className="flex items-center gap-1 mt-0.5">
           <span style={{ height: 1, width: 20, background: subColor, display: 'inline-block' }} />

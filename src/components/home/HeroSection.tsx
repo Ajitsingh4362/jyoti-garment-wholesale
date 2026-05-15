@@ -14,7 +14,7 @@ const slides = [
     cta: 'View Jackets',
     ctaLink: '/shop?category=Jackets',
     bg: 'from-[#0e1530] via-[#1B2A6B] to-[#0e1530]',
-    image: 'https://res.cloudinary.com/dsgougicp/image/upload/q_auto/f_auto/v1778582225/ChatGPT_Image_May_12_2026_04_06_09_PM_awdhnj.png?w=800&q=90',
+    image: 'https://res.cloudinary.com/dsgougicp/image/upload/q_auto/f_auto/v1778866145/ChatGPT_Image_May_15_2026_10_57_25_PM_dm3umw.png?w=800&q=90',
   },
   {
     tag: 'Bulk Orders Welcome',
@@ -24,7 +24,7 @@ const slides = [
     cta: 'Shop Kurtas',
     ctaLink: '/shop?category=Kurtas',
     bg: 'from-[#1a0a0a] via-[#4a0d1a] to-[#1a0a0a]',
-    image: 'https://res.cloudinary.com/dsgougicp/image/upload/q_auto/f_auto/v1778582225/ChatGPT_Image_May_12_2026_04_06_09_PM_awdhnj.png?w=800&q=90',
+    image: 'https://res.cloudinary.com/dsgougicp/image/upload/q_auto/f_auto/v1778866128/ChatGPT_Image_May_15_2026_10_53_36_PM_qhngls.png?w=800&q=90',
   },
   {
     tag: 'Winter Collection',
@@ -34,7 +34,7 @@ const slides = [
     cta: 'Winter Collection',
     ctaLink: '/shop?category=Winter+Wear',
     bg: 'from-[#0a1020] via-[#1B2A6B] to-[#0a1020]',
-    image: 'https://images.unsplash.com/photo-1542272604-787c3835535d?w=800&q=90',
+    image: 'https://res.cloudinary.com/dsgougicp/image/upload/q_auto/f_auto/v1778865759/ChatGPT_Image_May_15_2026_10_51_14_PM_wte3d4.png?w=800&q=90',
   },
 ];
 
@@ -82,8 +82,8 @@ export default function HeroSection() {
       <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-gradient-to-b from-[#C8102E] via-[#C8102E] to-transparent" />
 
       {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 h-full min-h-[90vh] flex items-center">
-        <div className={`max-w-2xl transition-all duration-500 ${animating ? 'opacity-0 translate-y-4' : 'opacity-100 translate-y-0'}`}>
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-5 sm:px-10 h-full min-h-[90vh] overflow-hidden flex items-center">
+        <div className={`w-full max-w-2xl overflow-hidden transition-all duration-500 ${animating ? 'opacity-0 translate-y-4' : 'opacity-100 translate-y-0'}`}>
           {/* Tag */}
           <div className="flex items-center gap-3 mb-6">
             <div className="h-px w-10 bg-[#C8102E]" />
@@ -124,7 +124,7 @@ export default function HeroSection() {
           </div>
 
           {/* Stats */}
-          <div className="flex gap-8 mt-12 pt-8 border-t border-white/10">
+          <div className="flex flex-wrap justify-center sm:justify-start gap-4 sm:gap-8 mt-12 pt-8 border-t border-white/10">
             {[
               { num: '500+', label: 'Retail Partners' },
               { num: '50+', label: 'Product Styles' },

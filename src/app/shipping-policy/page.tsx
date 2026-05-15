@@ -98,7 +98,7 @@ export default function ShippingPolicyPage() {
         <section>
           <h2 className="font-display text-xl font-bold text-[#1B2A6B] mb-3">8. Contact for Shipping Issues</h2>
           <div className="bg-[#F8F9FC] p-4 text-sm">
-            <p><strong>Jyoti Garment – Shipping Support</strong></p>
+            <p><strong>JYOTI GARMENTS – Shipping Support</strong></p>
             <p>Email: shipping@jyotigarment.com</p>
             <p>Phone: +91 98765 43210 (Mon–Sat, 10am–6pm)</p>
           </div>

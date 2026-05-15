@@ -5,7 +5,7 @@ import Providers from '@/components/Providers';
 import WhatsAppButton from '@/components/ui/WhatsAppButton';
 
 export const metadata: Metadata = {
-  title: 'Jyoti Garment – Premium Wholesale Clothing | Ludhiana',
+  title: 'JYOTI GARMENTS – Premium Wholesale Clothing | Ludhiana',
   description: 'Leading wholesale clothing manufacturer in Ludhiana. Jackets, shirts, ethnic wear & more. Bulk orders welcome. Factory direct pricing.',
   keywords: 'wholesale clothing, jacket manufacturer, Ludhiana factory, bulk clothing, premium garments, wholesale supplier India',
 };

@@ -34,8 +34,17 @@ export default function LoginPage() {
       <div className="hidden lg:flex w-1/2 bg-gradient-to-br from-[#1B2A6B] to-[#0e1530] flex-col items-center justify-center p-12 relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
           {Array.from({ length: 40 }).map((_, i) => (
-            <span key={i} className="absolute text-white text-4xl font-display" style={{ top: `${Math.random()*100}%`, left: `${Math.random()*100}%` }}>◆</span>
-          ))}
+  <span
+    key={i}
+    className="absolute text-white text-4xl font-display"
+    style={{
+      top: `${(i * 7) % 100}%`,
+      left: `${(i * 13) % 100}%`
+    }}
+  >
+    ◆
+  </span>
+))}
         </div>
         <div className="relative z-10 text-center">
           <Logo variant="light" size="lg" />
@@ -75,7 +84,7 @@ export default function LoginPage() {
                     onChange={(e) => setEmail(e.target.value)}
                     required
                     placeholder="you@example.com"
-                    className="input-field pl-10"
+                    className="w-full border border-gray-300 py-3 pl-12 pr-4 focus:outline-none"
                   />
                 </div>
               </div>
@@ -90,7 +99,7 @@ export default function LoginPage() {
                     onChange={(e) => setPassword(e.target.value)}
                     required
                     placeholder="••••••••"
-                    className="input-field pl-10 pr-10"
+                    className="w-full border border-gray-300 py-3 pl-12 pr-12 focus:outline-none"
                   />
                   <button type="button" onClick={() => setShowPw(!showPw)} className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400">
                     {showPw ? <FiEyeOff size={16} /> : <FiEye size={16} />}

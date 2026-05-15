@@ -85,7 +85,7 @@ export default function ReturnPolicyPage() {
         <section>
           <h2 className="font-display text-xl font-bold text-[#1B2A6B] mb-3">7. Contact for Returns</h2>
           <div className="bg-[#F8F9FC] p-4 text-sm">
-            <p><strong>Returns Department – Jyoti Garment</strong></p>
+            <p><strong>Returns Department – JYOTI GARMENTS</strong></p>
             <p>Email: returns@jyotigarment.com</p>
             <p>Phone: +91 98765 43210 (Mon–Sat, 10am–6pm)</p>
           </div>

@@ -28,7 +28,7 @@ export default function SignupPage() {
     try {
       await axios.post('/api/users', { name: form.name, email: form.email, phone: form.phone, password: form.password });
       await signIn('credentials', { email: form.email, password: form.password, redirect: false });
-      toast.success('Account created! Welcome to Jyoti Garment.');
+      toast.success('Account created! Welcome to JYOTI GARMENTS.');
       router.push('/');
     } catch (err: any) {
       toast.error(err.response?.data?.error || 'Registration failed');
@@ -59,7 +59,7 @@ export default function SignupPage() {
               <div key={f.name}>
                 <label className="text-xs font-semibold text-gray-600 uppercase tracking-wide block mb-1.5">{f.label}</label>
                 <div className="relative">
-                  <f.icon size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" />
+                  <f.icon size={14} className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 pointer-events-none" />
                   <input
                     type={f.type}
                     name={f.name}
@@ -67,7 +67,7 @@ export default function SignupPage() {
                     onChange={handleChange}
                     required={f.name !== 'phone'}
                     placeholder={f.placeholder}
-                    className="input-field pl-10"
+                    className="w-full border border-gray-300 py-3 pl-14 pr-4 focus:outline-none"
                   />
                 </div>
               </div>

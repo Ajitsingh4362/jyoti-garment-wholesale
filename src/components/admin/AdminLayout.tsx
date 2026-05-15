@@ -40,7 +40,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
           <div className="flex items-center gap-2">
             <div className="w-10 h-10 bg-[#C8102E] flex items-center justify-center font-bold text-white text-lg font-display">JG</div>
             <div>
-              <p className="font-bold text-white text-sm">JYOTI GARMENT</p>
+              <p className="font-bold text-white text-sm">JYOTI GARMENTS</p>
               <p className="text-[10px] text-[#C8102E] font-bold tracking-widest">WHOLESALE ADMIN</p>
             </div>
           </div>
@@ -78,7 +78,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
           <h1 className="font-display font-bold text-[#1B2A6B] text-lg">
             {navItems.find(n => n.href === pathname)?.label || 'Admin'}
           </h1>
-          <span className="text-xs text-gray-400 hidden sm:block">Jyoti Garment Wholesale</span>
+          <span className="text-xs text-gray-400 hidden sm:block">JYOTI GARMENTS Wholesale</span>
         </header>
         <main className="flex-1 p-4 sm:p-6">{children}</main>
       </div>

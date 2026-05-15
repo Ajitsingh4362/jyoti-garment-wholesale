@@ -13,7 +13,7 @@ export interface ISettings extends Document {
 
 const SettingsSchema = new Schema<ISettings>({
   globalMoq: { type: Number, default: 12 },
-  siteName: { type: String, default: 'Jyoti Garment' },
+  siteName: { type: String, default: 'JYOTI GARMENTS' },
   whatsapp: { type: String, default: '917870863410' },
   phone: { type: String, default: '+91 78708 63410' },
   email: { type: String, default: 'jyotigarment@gmail.com' },

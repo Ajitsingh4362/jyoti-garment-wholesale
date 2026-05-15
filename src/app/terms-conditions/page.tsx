@@ -24,7 +24,7 @@ export default function TermsPage() {
             <li>Use the site in any way that violates applicable laws or regulations</li>
             <li>Transmit any unsolicited or unauthorized advertising material</li>
             <li>Attempt to gain unauthorized access to any part of the website</li>
-            <li>Use the site to harm or defraud Jyoti Garment or other users</li>
+            <li>Use the site to harm or defraud JYOTI GARMENTS or other users</li>
           </ul>
         </section>
 
@@ -46,12 +46,12 @@ export default function TermsPage() {
 
         <section>
           <h2 className="font-display text-xl font-bold text-[#1B2A6B] mb-3">6. Intellectual Property</h2>
-          <p>All content on this website including logos, text, graphics, images, and software is the property of Jyoti Garment and is protected by applicable intellectual property laws. You may not reproduce, distribute, or create derivative works without our express written permission.</p>
+          <p>All content on this website including logos, text, graphics, images, and software is the property of JYOTI GARMENTS and is protected by applicable intellectual property laws. You may not reproduce, distribute, or create derivative works without our express written permission.</p>
         </section>
 
         <section>
           <h2 className="font-display text-xl font-bold text-[#1B2A6B] mb-3">7. Limitation of Liability</h2>
-          <p>To the maximum extent permitted by law, Jyoti Garment shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of our website or products, even if we have been advised of the possibility of such damages.</p>
+          <p>To the maximum extent permitted by law, JYOTI GARMENTS shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of our website or products, even if we have been advised of the possibility of such damages.</p>
         </section>
 
         <section>
@@ -67,7 +67,7 @@ export default function TermsPage() {
         <section>
           <h2 className="font-display text-xl font-bold text-[#1B2A6B] mb-3">10. Contact</h2>
           <div className="bg-[#F8F9FC] p-4 text-sm">
-            <p><strong>Jyoti Garment</strong> | 123 Textile Market, Surat, Gujarat – 395003</p>
+            <p><strong>JYOTI GARMENTS</strong> | 123 Textile Market, Surat, Gujarat – 395003</p>
             <p>Email: legal@jyotigarment.com | Phone: +91 98765 43210</p>
           </div>
         </section>

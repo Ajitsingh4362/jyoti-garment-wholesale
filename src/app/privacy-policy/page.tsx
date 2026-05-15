@@ -15,7 +15,7 @@ export default function PrivacyPolicyPage() {
 
           <section>
             <h2 className="font-display text-xl font-bold text-[#1B2A6B] mb-3">1. Introduction</h2>
-            <p>Jyoti Garment ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website jyotigarment.com or make a purchase from us.</p>
+            <p>JYOTI GARMENTS ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website jyotigarment.com or make a purchase from us.</p>
             <p className="mt-2">By using our website, you agree to the collection and use of information in accordance with this policy.</p>
           </section>
 
@@ -86,7 +86,7 @@ export default function PrivacyPolicyPage() {
             <h2 className="font-display text-xl font-bold text-[#1B2A6B] mb-3">10. Contact Us</h2>
             <p>If you have any questions about this Privacy Policy, please contact us:</p>
             <div className="mt-3 bg-[#F8F9FC] p-4 text-sm">
-              <p><strong>Jyoti Garment</strong></p>
+              <p><strong>JYOTI GARMENTS</strong></p>
               <p>123 Textile Market, Surat, Gujarat – 395003</p>
               <p>Email: privacy@jyotigarment.com</p>
               <p>Phone: +91 98765 43210</p>

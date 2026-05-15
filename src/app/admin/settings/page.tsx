@@ -9,7 +9,7 @@ import { FiSave, FiSettings } from 'react-icons/fi';
 export default function AdminSettingsPage() {
   const [settings, setSettings] = useState({
     globalMoq: 12,
-    siteName: 'Jyoti Garment',
+    siteName: 'JYOTI GARMENTS',
     whatsapp: '917870863410',
     phone: '+91 78708 63410',
     email: 'jyotigarment@gmail.com',

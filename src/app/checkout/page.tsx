@@ -86,7 +86,7 @@ export default function CheckoutPage() {
           key: process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID,
           amount: total * 100,
           currency: 'INR',
-          name: 'Jyoti Garment',
+          name: 'JYOTI GARMENTS',
           description: 'Premium Clothing Order',
           order_id: data.razorpayOrderId,
           handler: async (response: any) => {

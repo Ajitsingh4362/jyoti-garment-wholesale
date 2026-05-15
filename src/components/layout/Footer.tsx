@@ -116,7 +116,7 @@ export default function Footer() {
       {/* Bottom */}
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-col md:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-gray-500">© {new Date().getFullYear()} Jyoti Garment. All rights reserved. | Ludhiana, Punjab</p>
+          <p className="text-xs text-gray-500">© {new Date().getFullYear()} JYOTI GARMENTS. All rights reserved. | Ludhiana, Punjab</p>
           <p className="text-xs text-gray-600">Made with ♥ in India 🇮🇳</p>
         </div>
       </div>
