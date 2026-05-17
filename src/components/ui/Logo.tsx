@@ -19,7 +19,8 @@ export default function Logo({ variant = 'dark', size = 'md' }: LogoProps) {
        <img
   src="https://res.cloudinary.com/dsgougicp/image/upload/q_auto/f_auto/v1778577016/WhatsApp_Image_2026-05-12_at_13.00.45_vnlqcl.jpg"
   alt="JYOTI GARMENTS"
-  style={{ height: px * 1.8, width: 'auto' }}
+ className="h-10 md:h-auto w-auto"
+style={{ height: size === 'sm' ? 40 : px * 1.8 }}
 />
 
       {/* Text */}

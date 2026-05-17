@@ -64,7 +64,7 @@ export default function Header() {
       {/* Main Header */}
       <header className={`sticky top-0 z-50 transition-all duration-300 ${scrolled ? 'bg-white shadow-luxury' : 'bg-white border-b border-gray-100'}`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="flex items-center justify-between h-16 md:h-20 gap-2 min-w-0 overflow-hidden">
+          <div className="flex items-center justify-between h-16 md:h-20 gap-2">
             <button className="md:hidden text-[#1B2A6B] p-1" onClick={() => setMobileOpen(!mobileOpen)}>
               {mobileOpen ? <FiX size={24} /> : <FiMenu size={24} />}
             </button>
